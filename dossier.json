@@ -1,0 +1,58 @@
+{
+  "title": "Sambal Circuit GP",
+  "kind": "kart-racer-game",
+  "summary": "Original offline pseudo-3D kart racer on a tropical volcano island: 8 karts on a starting grid, 3 laps, curves and hills, centrifugal drift, off-road slowdown, rival AI with rubber-banding and collisions, item boxes (Sambal Boost, Bubble Shield, Durian Drop, Coconut Rocket), lap counter, live position, speedometer, minimap, countdown and a finish you can cross first.",
+  "play": "game/index.html",
+  "screenshots": [
+    "screenshots/grid.png",
+    "screenshots/race.png",
+    "screenshots/item.png",
+    "screenshots/finish.png"
+  ],
+  "controls": [
+    "W/Up gas",
+    "S/Down brake",
+    "A-D/Left-Right steer",
+    "SPACE use item",
+    "R restart",
+    "mouse/touch sides to steer"
+  ],
+  "network": "none at runtime; all art is canvas paths, all logic inline JS",
+  "files": [
+    {
+      "path": "game/index.html",
+      "bytes": 21941,
+      "sha256": "e51221172190d0684927206d0145d1f557110e4ac491a00d8ae7ceae654912dc"
+    },
+    {
+      "path": "screenshots/grid.png",
+      "bytes": 138952,
+      "sha256": "cdda17b21c33e2f3c53bc8578b8143d5b2f9015a16a02a640c84ddfd80cb5dd0"
+    },
+    {
+      "path": "screenshots/race.png",
+      "bytes": 114305,
+      "sha256": "0695df496ed7ff85c65ec2b25514114508f83e065d975066e62e381748b436ab"
+    },
+    {
+      "path": "screenshots/item.png",
+      "bytes": 133733,
+      "sha256": "7df98267b04259aa7002d1511b142d3929e515a54fe5b110fd33cdba4e4fdedf"
+    },
+    {
+      "path": "screenshots/finish.png",
+      "bytes": 145260,
+      "sha256": "965b624456184ad1977c7f664a0af96cbefe8f20edc288501ad8a4a27c5c5835"
+    },
+    {
+      "path": "README.md",
+      "bytes": 709,
+      "sha256": "32c9f6737cc8dddd3261dee834baf2978fd0c64fa9336439884eb514aeebf02d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1091,
+      "sha256": "d793c2173e7d214feaa8edb2121beb56af8f350c7efdfab6d436ce02b2a90c12"
+    }
+  ]
+}
